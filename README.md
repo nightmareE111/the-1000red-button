@@ -26,4 +26,4 @@ A unique interactive web experience built around a simple promise: claim your $1
 ## Project
 **Created by:** nightmareE111
 
-**Repository:** https://github.com/nightmareE111/the-1000red-button
+ [https://github.com/nightmareE111/the-1000red-button](https://nightmaree111.github.io/the-1000red-button/)
